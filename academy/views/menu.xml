@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <menuitem id="menu_academy_root" name="Academia" sequence="10"/>
+        
+        <menuitem id="menu_profesor" name="Profesores" parent="menu_academy_root" action="action_profesor"/>
+        <menuitem id="menu_curso" name="Cursos" parent="menu_academy_root" action="action_curso"/>
+        <menuitem id="menu_sesion" name="Sesiones" parent="menu_academy_root" action="action_sesion"/>
+        <menuitem id="menu_alumno" name="Alumnos" parent="menu_academy_root" action="action_alumno"/>
+        <menuitem id="menu_clases" name="Clases" parent="menu_academy_root" action="action_clases"/>
+        <menuitem id="menu_matricula" name="Matrículas" parent="menu_academy_root" action="action_matricula"/>
+        <menuitem id="menu_facturacion" name="Facturación" parent="menu_academy_root" action="action_facturacion"/>
+    </data>
+</odoo>

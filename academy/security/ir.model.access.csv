@@ -1,0 +1,8 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_academy_profesor,academy.profesor,model_academy_profesor,base.group_user,1,1,1,1
+access_academy_curso,academy.curso,model_academy_curso,base.group_user,1,1,1,1
+access_academy_sesion,academy.sesion,model_academy_sesion,base.group_user,1,1,1,1
+access_academy_alumno,academy.alumno,model_academy_alumno,base.group_user,1,1,1,1
+access_academy_clases,academy.clases,model_academy_clases,base.group_user,1,1,1,1
+access_academy_matricula,academy.matricula,model_academy_matricula,base.group_user,1,1,1,1
+access_academy_facturacion,academy.facturacion,model_academy_facturacion,base.group_user,1,1,1,1
